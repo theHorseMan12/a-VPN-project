@@ -30,12 +30,14 @@ To get started with the  VPN, follow the steps below:
 
 6. **Client configuration and setup:** Configure the client by first navigating to the configuration file inside the client folder. inside the config file change the `main_auth_ip` field to the IP address of the management server along with the `main_auth_port`, `client_ip`, and `interface` to their corresponding values (Note: the value of the `interface` field is the index of the NIC corresponding to the `client_ip` field).<br>After configuring the client, start the client by executing the following command in the terminal:<br>`python client_main.py`
 
+## Requirements: 
+- scapy
+- customtkinter
+- Pillow
+- pydivert
+- cryptography
+- pyotp
+
+
 
 **Note:** This Enterprise VPN Project is developed solely for educational purposes and should not be used in a production environment or for commercial purposes. It serves as a learning tool to understand the concepts and implementation of a secure VPN solution. While efforts have been made to ensure the security and functionality of the project, it may not meet the stringent requirements necessary for real-world production or commercial use.
-
-scapy
-customtkinter
-Pillow
-pydivert
-cryptography
-pyotp
