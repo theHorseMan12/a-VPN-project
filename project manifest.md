@@ -1,4 +1,4 @@
-# Introduction:
+
 this project was an old school project of mine that I wanted to reinvent into a large enterprise VPN for learning purposes.
 it's been a while since I last touched code and handled any kind of cyber projects, so I aim to benefit a lot from this project.
 
